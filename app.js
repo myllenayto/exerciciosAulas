@@ -1,7 +1,7 @@
 alert('Boas vindas ao jogo do número secreto');
-let numeroSecreto = 5;
+let numeroSecreto = 6;
 let chute = prompt('Escolha um número entre 1 e 10');
 
 if(numeroSecreto == chute) {
-    console.log('Isso ai, você descobriu o numero secreto! (5)') ;
+    console.log('Isso ai, você descobriu o numero secreto! (6)') ;
 }
